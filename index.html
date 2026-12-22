@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Gita Nitya — Daily Bhagavad Gita wisdom, Sanskrit word-by-word study, guided practice lessons, breath & mantra meditation, and reflection journal." />
+  <meta name="theme-color" content="#FAF6EE" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Gita Nitya" />
+  <meta name="google-client-id" content="" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+  <title>Gita Nitya — Daily Bhagavad Gita Knowledge &amp; Practice</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FAF6EE'/%3E%3Cpath d='M32 12c5 10 9 18 9 26 0 7-4 12-9 12s-9-5-9-12c0-8 4-16 9-26z' fill='%23B5522A'/%3E%3Cpath d='M32 48c-8-1-16-6-20-15 8-1 15 3 20 11 5-8 12-12 20-11-4 9-12 14-20 15z' fill='%239A742E' opacity='0.88'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="#today" class="brand" aria-label="Gita Nitya home">
+        <svg class="brand-mark" viewBox="0 0 40 40" width="32" height="32" aria-hidden="true">
+          <circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1" opacity="0.28" />
+          <path d="M20 7.5c3.4 6.5 5.8 11.4 5.8 16.5 0 4.3-2.6 7.4-5.8 7.4s-5.8-3.1-5.8-7.4c0-5.1 2.4-10 5.8-16.5z" fill="currentColor" />
+          <path d="M20 30.8c-5.4-.7-10.4-3.8-13-9.3 5.2-.7 9.7 1.8 13 6.8 3.3-5 7.8-7.5 13-6.8-2.6 5.5-7.6 8.6-13 9.3z" fill="var(--accent-gold)" opacity="0.92" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-title">Gita Nitya</span>
+          <span class="brand-sanskrit" lang="sa">भगवद्गीता</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <button class="nav-tab" data-view="today" aria-current="page">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <span>Today</span>
+        </button>
+        <button class="nav-tab" data-view="lessons">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+          </svg>
+          <span>Paths</span>
+        </button>
+        <button class="nav-tab" data-view="practice">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22c5-4 8-8 8-12a8 8 0 0 0-16 0c0 4 3 8 8 12z"></path>
+            <circle cx="12" cy="10" r="2.5"></circle>
+          </svg>
+          <span>Breath</span>
+        </button>
+        <button class="nav-tab" data-view="explore">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <span>Explore</span>
+        </button>
+        <button class="nav-tab" data-view="journal">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 20h9"></path>
+            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+          </svg>
+          <span>Journal</span>
+        </button>
+      </nav>
+
+      <div class="header-actions">
+        <button class="streak-pill" id="header-streak-btn" title="View practice consistency" aria-label="Current practice streak">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+            <path d="M12 2c1.5 3.2 4 5.2 4.8 8.3A5.8 5.8 0 0 1 18 14a6 6 0 0 1-12 0c0-2.4 1.2-4.6 3-6.1-.1 1.6.5 2.8 1.5 3.5-.3-2.5.4-5.7 1.5-9.4z"/>
+          </svg>
+          <span id="streak-count">0</span>
+          <span class="streak-label">day streak</span>
+        </button>
+
+        <button class="account-btn" id="account-btn" aria-label="Account and Google Sign-In" title="Sign in with Google">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="8" r="4"></circle>
+            <path d="M4 20c1.6-4 5-6 8-6s6.4 2 8 6"></path>
+          </svg>
+          <span class="account-label" id="account-label">Sign in</span>
+        </button>
+
+        <button class="icon-btn" id="theme-toggle" aria-label="Switch to evening dark theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="app-main" tabindex="-1">
+    <section id="view-today" class="view is-active" aria-label="Today's lesson"></section>
+    <section id="view-lessons" class="view" aria-label="Structured learning paths" hidden></section>
+    <section id="view-practice" class="view" aria-label="Breath and mantra practice" hidden></section>
+    <section id="view-explore" class="view" aria-label="Explore verses" hidden></section>
+    <section id="view-journal" class="view" aria-label="Journal and progress" hidden></section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <p class="footer-motto" lang="sa">समत्वं योग उच्यते</p>
+      <p class="footer-sub">“Equanimity itself is yoga.” — Bhagavad Gita 2.48 &middot; Stored privately in your browser</p>
+    </div>
+  </footer>
+
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <button class="mobile-nav-btn" data-view="today" aria-current="page">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2"></path></svg>
+      <span>Today</span>
+    </button>
+    <button class="mobile-nav-btn" data-view="lessons">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+      <span>Paths</span>
+    </button>
+    <button class="mobile-nav-btn" data-view="practice">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22c5-4 8-8 8-12a8 8 0 0 0-16 0c0 4 3 8 8 12z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>
+      <span>Breath</span>
+    </button>
+    <button class="mobile-nav-btn" data-view="explore">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m21 21-4.3-4.3"></path></svg>
+      <span>Explore</span>
+    </button>
+    <button class="mobile-nav-btn" data-view="journal">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+      <span>Journal</span>
+    </button>
+  </nav>
+
+  <!-- Toast notifications -->
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Confirmation / info modal -->
+  <div id="modal-backdrop" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-body">
+      <h2 id="modal-title" class="modal-title"></h2>
+      <p id="modal-body" class="modal-body"></p>
+      <div class="modal-actions">
+        <button id="modal-cancel" class="btn btn-secondary">Cancel</button>
+        <button id="modal-confirm" class="btn btn-primary">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Google Sign-In & Account modal -->
+  <div id="auth-modal-backdrop" class="modal-backdrop" hidden>
+    <div class="modal-dialog auth-dialog" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+      <div class="auth-dialog-top">
+        <h2 id="auth-modal-title" class="modal-title" style="margin:0">Account &amp; Sync</h2>
+        <button type="button" class="icon-btn" id="auth-modal-close" aria-label="Close account dialog">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="auth-modal-content"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

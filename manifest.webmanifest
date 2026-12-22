@@ -1,0 +1,38 @@
+{
+  "name": "Gita Nitya — Daily Bhagavad Gita",
+  "short_name": "Gita Nitya",
+  "description": "Daily Bhagavad Gita wisdom, Sanskrit study, guided practice lessons, breath & mantra meditation, and private reflection journal.",
+  "start_url": "/#today",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF6EE",
+  "theme_color": "#FAF6EE",
+  "categories": ["education", "lifestyle", "health"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Today's Lesson",
+      "short_name": "Today",
+      "url": "/#today"
+    },
+    {
+      "name": "Breath & Mantra",
+      "short_name": "Breath",
+      "url": "/#practice"
+    }
+  ]
+}
